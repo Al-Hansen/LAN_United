@@ -1,0 +1,5 @@
+# Installed via apt on Raspberry Pi OS: python3-picamera2 python3-opencv python3-numpy python3-lgpio
+# Use a venv created with --system-site-packages.
+adafruit-circuitpython-motorkit
+adafruit-circuitpython-vl53l1x
+rpi-hardware-pwm
